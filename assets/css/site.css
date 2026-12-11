@@ -183,3 +183,11 @@ button{font:inherit;color:inherit}
 .belir.gorundu{opacity:1;transform:none}
 .no-js .belir{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.belir{opacity:1;transform:none}}
+.sahne-cift{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,28px);align-items:end}
+.sahne-cift .sahne-kart{width:100%;padding:16px 14px 0}
+.sahne-cift .sahne-kart img{max-height:min(54svh,480px)}
+.sahne-cift .sahne-kart:nth-child(2){background:linear-gradient(180deg,#DDEBDD,#C3D9C6 60%,#A9C7B4)}
+@media (max-width:520px){.sahne-cift{grid-template-columns:1fr}}
+.genis-kart{margin:0 0 clamp(28px,4vw,48px);border:var(--kontur);border-radius:28px;box-shadow:var(--cel);position:relative;background:#FFFDF7}
+.genis-kart img{display:block;width:100%;height:auto;border-radius:25px}
+.genis-kart figcaption{position:absolute;left:18px;bottom:-18px;background:#FFFDF7;color:var(--murekkep);border:var(--kontur);border-radius:18px;padding:8px 14px;font-weight:600;font-size:.95rem;box-shadow:3px 3px 0 var(--murekkep)}

@@ -21,16 +21,16 @@ const KANALLAR = {
 const L = {
   en: {
     lang: 'en', yol: '', kanon: URL_KOK, digerAd: 'TR', digerEtiket: 'Türkçe', digerYol: 'tr/',
-    title: 'Ahali: a life simulation where you build your dream home',
-    desc: 'Ahali is a life simulation in development for PC: raise a family across generations, build and paint the home you imagine, and watch a town live on its own.',
+    title: 'Ahali: a life simulation in a town that lives on its own',
+    desc: 'Ahali is a life simulation in development for PC: move into a town with thirty years of history, raise a family across generations and build the home you imagine.',
     heroEtiket: 'A limewashed house with a terracotta roof on a hillside above a bay, drawn for this site.',
     aileEtiket: 'Kemal, Defne, Ece and Tarık, an Ahali family, rendered from the game’s own character models.',
-    nav: ['Paint', 'Build', 'People', 'Town', 'FAQ'], menu: 'Main',
+    nav: ['Town', 'People', 'Home', 'Paint', 'FAQ'], menu: 'Main',
     atla: 'Skip to content',
     ust: 'Life simulation · in development · PC',
-    h1: 'Build the home you have always imagined.',
-    alt: 'Raise a family across generations in a sunlit town that keeps its own stories going, whether you watch or not.',
-    d1: 'Paint a room', d2: 'Meet the people',
+    h1: 'A town that was alive before you arrived.',
+    alt: 'Every resident has a home, a job and a past. Raise a family across generations, build the home you imagine, and the town keeps its own stories going whether you watch or not.',
+    d1: 'See the town', d2: 'Meet the people',
     saatBaslik: 'Time of day', saatler: ['Morning', 'Noon', 'Golden hour', 'Evening'], gun: 'Day 1 · Spring',
     kaydir: 'Scroll to pass the day',
     boyaUst: 'Paint everything', boyaH: 'Any colour on any channel.',
@@ -46,16 +46,18 @@ const L = {
     yarat: 'A few strong shape controls that stay inside the house style. Every garment and hairstyle takes any colour and pattern, and a person’s colours stay linked unless you change them.',
     kisiler: ['defne', 'tarik', 'ece', 'kemal'],
     sohbetEtiket: 'Defne and Lale catch up.',
+    gitarEtiket: 'Tarık plays the guitar.',
+    odaResimEtiket: 'A furnished living room built from the game’s own furniture models.',
     bagUst: 'Bonds & generations', bagH: 'A family tree you are proud of.',
     bag: [['Why they like each other', 'Every pair has closeness and romance, each built from remembered reasons that fade, so the answer to “why” is always there.'], ['From baby to elder', 'Baby, child, teen, young adult, adult, elder. Looks blend from the parents with variation; traits and talents lean their way.'], ['Things remember too', 'An heirloom keeps the paint someone chose and its story, and the family cookbook carries recipes to the grandchildren.']],
     kusakEtiket: 'Kemal and his granddaughter Ece.',
     kasUst: 'A town that lives on its own', kasH: 'Come back after a week. Find news, not a frozen picture.',
-    kasP: 'Families meet, marry, move, age and pass on without you, and a town director keeps the population healthy. Every resident has a real home, a schedule and a memory.',
+    kasP: 'Every new town is born with thirty years of history: on day one the bakery is already run by its second generation and the elders share childhood memories. Families meet, marry, move, age and pass on without you. Every resident has a real home, a schedule and a memory, so the faces on your street are people you come to know.',
     sayi: [['40–60', 'residents in a village'], ['80–110', 'in a coastal town'], ['180–220', 'in the metropolis']],
     yerUst: 'Places & journeys', yerH: 'Four kinds of place, none a copy of another.',
     yerler: [['Metropolis', 'Penthouses and a night club of music, dance, coffee and fresh juice.'], ['Coast', 'A marina and sailing trips.'], ['Mountain', 'A climbing trail and a lookout hill.'], ['Village', 'Pastures, farms and quiet water.']],
     notH: 'About these pictures',
-    notP: 'The people are rendered from Ahali’s own character models and posed with the game’s own animation clips. The hillside and the room are drawn for this site. None of it is gameplay footage; that comes when the first playable day is ready.',
+    notP: 'The people and the furniture are rendered from Ahali’s own models; the poses follow our own stance code, tuned to measured reference poses. The hillside and the paintable room are drawn for this site. None of it is gameplay footage; that comes when the first playable day is ready.',
     sssH: 'Questions',
     sss: [
       ['Can I play Ahali now?', 'Not yet. Ahali is in development for PC.'],
@@ -67,16 +69,16 @@ const L = {
   },
   tr: {
     lang: 'tr', yol: '../', kanon: URL_KOK + 'tr/', digerAd: 'EN', digerEtiket: 'English', digerYol: '../',
-    title: 'Ahali: hayalindeki evi kurduğun yaşam simülasyonu',
-    desc: 'Ahali, PC için geliştirilen bir yaşam simülasyonu: kuşaklar boyu bir aile büyüt, hayalindeki evi kur ve boya, kendi kendine yaşayan bir kasabayı izle.',
+    title: 'Ahali: kendi kendine yaşayan bir kasabada yaşam simülasyonu',
+    desc: 'Ahali, PC için geliştirilen bir yaşam simülasyonu: otuz yıllık geçmişi olan bir kasabaya taşın, kuşaklar boyu bir aile büyüt, hayalindeki evi kur.',
     heroEtiket: 'Koyun üstündeki yamaçta kiremit çatılı badanalı bir ev; bu site için çizildi.',
     aileEtiket: 'Bir Ahali ailesi: Kemal, Defne, Ece ve Tarık; oyunun kendi karakter modellerinden render edildi.',
-    nav: ['Boya', 'İnşa', 'İnsanlar', 'Kasaba', 'SSS'], menu: 'Ana menü',
+    nav: ['Kasaba', 'İnsanlar', 'Ev', 'Boya', 'SSS'], menu: 'Ana menü',
     atla: 'İçeriğe geç',
     ust: 'Yaşam simülasyonu · geliştiriliyor · PC',
-    h1: 'Hayalindeki evi kur.',
-    alt: 'Güneşli bir kasabada kuşaklar boyu bir aile büyüt; sen bakmasan da kasaba kendi hikâyelerini sürdürür.',
-    d1: 'Bir oda boya', d2: 'İnsanlarla tanış',
+    h1: 'Sen gelmeden önce de yaşayan bir kasaba.',
+    alt: 'Her sakinin bir evi, bir işi ve bir geçmişi var. Kuşaklar boyu bir aile büyüt, hayalindeki evi kur; sen bakmasan da kasaba kendi hikâyelerini sürdürür.',
+    d1: 'Kasabayı gör', d2: 'İnsanlarla tanış',
     saatBaslik: 'Günün saati', saatler: ['Sabah', 'Öğle', 'Altın saat', 'Akşam'], gun: '1. gün · İlkbahar',
     kaydir: 'Günü geçirmek için kaydır',
     boyaUst: 'Her şeyi boya', boyaH: 'Her kanala her renk.',
@@ -92,16 +94,18 @@ const L = {
     yarat: 'Ev stilinin içinde kalan az ama güçlü şekil ayarları. Her kıyafet ve saç her renge ve desene girer; kişinin renkleri sen değiştirmedikçe birbirine bağlı kalır.',
     kisiler: ['defne', 'tarik', 'ece', 'kemal'],
     sohbetEtiket: 'Defne ile Lale sohbet ediyor.',
+    gitarEtiket: 'Tarık gitar çalıyor.',
+    odaResimEtiket: 'Oyunun kendi mobilya modelleriyle döşenmiş bir salon.',
     bagUst: 'Bağlar ve kuşaklar', bagH: 'Gurur duyacağın bir soy ağacı.',
     bag: [['Neden birbirlerini seviyorlar', 'Her çiftin yakınlık ve romantizm ekseni var; ikisi de solan, hatırlanan nedenlerden kurulur, “neden” sorusunun cevabı hep oradadır.'], ['Bebekten yaşlılığa', 'Bebek, çocuk, ergen, genç yetişkin, yetişkin, yaşlı. Görünüş anne babadan çeşitlenerek karışır; özellikler ve yetenekler onlara yaslanır.'], ['Eşyalar da hatırlar', 'Yadigâr bir eşya birinin seçtiği boyayı ve hikâyesini taşır; aile tarif defteri tarifleri torunlara ulaştırır.']],
     kusakEtiket: 'Kemal ve torunu Ece.',
     kasUst: 'Kendi kendine yaşayan kasaba', kasH: 'Bir hafta sonra dön. Donmuş bir resim değil, haber bul.',
-    kasP: 'Aileler tanışır, evlenir, taşınır, yaşlanır ve göçer; sensiz de. Bir kasaba yönetmeni nüfusu sağlıklı tutar. Her sakinin gerçek bir evi, programı ve hafızası vardır.',
+    kasP: 'Her yeni kasaba otuz yıllık bir geçmişle doğar: ilk gün fırını ikinci kuşak işletir, yaşlılar çocukluk anılarını anlatır. Aileler tanışır, evlenir, taşınır, yaşlanır ve göçer; sensiz de. Her sakinin gerçek bir evi, programı ve hafızası vardır; sokağındaki yüzler zamanla tanıdığın insanlara dönüşür.',
     sayi: [['40–60', 'sakin, köyde'], ['80–110', 'sahil kasabasında'], ['180–220', 'metropolde']],
     yerUst: 'Yerler ve yolculuklar', yerH: 'Dört çeşit yer, hiçbiri ötekinin kopyası değil.',
     yerler: [['Metropol', 'Çatı katları ve müzik, dans, kahve, taze meyve suyunun gece kulübü.'], ['Sahil', 'Marina ve yelken gezileri.'], ['Dağ', 'Tırmanış patikası ve seyir tepesi.'], ['Köy', 'Meralar, çiftlikler ve sakin sular.']],
     notH: 'Bu görseller hakkında',
-    notP: 'İnsanlar Ahali’nin kendi karakter modellerinden render edildi ve oyunun kendi animasyon klipleriyle poz verdi. Yamaç ve oda bu site için çizildi. Hiçbiri oyun görüntüsü değil; o, ilk oynanabilir gün hazır olunca gelecek.',
+    notP: 'İnsanlar ve mobilyalar Ahali’nin kendi modellerinden render edildi; duruşlar kendi duruş kodumuzdan, ölçülmüş referans pozlara göre ayarlandı. Yamaç ve boyanabilir oda bu site için çizildi. Hiçbiri oyun görüntüsü değil; o, ilk oynanabilir gün hazır olunca gelecek.',
     sssH: 'Sorular',
     sss: [
       ['Ahali’yi şimdi oynayabilir miyim?', 'Henüz değil. Ahali PC için geliştiriliyor.'],
@@ -178,10 +182,10 @@ function sayfa(t) {
 <header class="ust">
   <a class="yazi-marka" href="${t.yol || './'}">Ahali</a>
   <nav class="menu" aria-label="${esc(t.menu)}">
-    <a class="gizle" href="#boya">${t.nav[0]}</a>
-    <a class="gizle" href="#ev">${t.nav[1]}</a>
-    <a class="gizle" href="#insanlar">${t.nav[2]}</a>
-    <a class="gizle" href="#kasaba">${t.nav[3]}</a>
+    <a class="gizle" href="#kasaba">${t.nav[0]}</a>
+    <a class="gizle" href="#insanlar">${t.nav[1]}</a>
+    <a class="gizle" href="#ev">${t.nav[2]}</a>
+    <a class="gizle" href="#boya">${t.nav[3]}</a>
     <a class="gizle" href="#sss">${t.nav[4]}</a>
     <a class="dil" href="${t.digerYol}" hreflang="${t.lang === 'tr' ? 'en' : 'tr'}" lang="${t.lang === 'tr' ? 'en' : 'tr'}" aria-label="${t.digerEtiket}">${t.digerAd}</a>
   </nav>
@@ -197,7 +201,7 @@ function sayfa(t) {
       <h1 id="h1">${esc(t.h1)}</h1>
       <p class="alt">${esc(t.alt)}</p>
       <div class="dugmeler">
-        <a class="dugme" href="#boya">${esc(t.d1)}</a>
+        <a class="dugme" href="#kasaba">${esc(t.d1)}</a>
         <a class="dugme ikincil" href="#insanlar">${esc(t.d2)}</a>
       </div>
     </div>
@@ -209,20 +213,12 @@ function sayfa(t) {
   </div>
 </section>
 
-<section class="bolum boya" id="boya" aria-labelledby="boya-h">
+<section class="bolum" id="kasaba" aria-labelledby="kas-h">
   <div class="kap">
-    <div class="giris belir"><p class="ust-yazi"><span>${esc(t.boyaUst)}</span></p><h2 id="boya-h">${esc(t.boyaH)}</h2><p>${esc(t.boyaP)}</p></div>
-    <div class="boya-izgara">
-      <div class="oda-kap">${odaSvg(esc(t.odaEtiket))}</div>
-      <div class="kanallar">${boyaKontrol(t)}</div>
-    </div>
-  </div>
-</section>
-
-<section class="bolum" id="ev" aria-labelledby="ev-h">
-  <div class="kap">
-    <div class="giris belir"><p class="ust-yazi"><span>${esc(t.evUst)}</span></p><h2 id="ev-h">${esc(t.evH)}</h2></div>
-    <ol class="ozellikler">${t.oz.map(([b, s], i) => `<li class="ozellik belir"><span class="no">0${i + 1}</span><h3>${esc(b)}</h3><p>${esc(s)}</p></li>`).join('')}</ol>
+    <div class="giris belir"><p class="ust-yazi"><span>${esc(t.kasUst)}</span></p><h2 id="kas-h">${esc(t.kasH)}</h2><p>${esc(t.kasP)}</p></div>
+    <div class="sayilar belir">${t.sayi.map(([b, s]) => `<div class="sayi"><b>${b}</b><span>${esc(s)}</span></div>`).join('')}</div>
+    <div class="yer-ust belir"><p class="ust-yazi"><span>${esc(t.yerUst)}</span></p><h3 class="yer-baslik">${esc(t.yerH)}</h3></div>
+    <ul class="yer-liste">${t.yerler.map(([b, s]) => `<li class="belir"><h3>${esc(b)}</h3><p>${esc(s)}</p></li>`).join('')}</ul>
   </div>
 </section>
 
@@ -230,7 +226,7 @@ function sayfa(t) {
   <div class="kap">
     <div class="insan-ust">
       <div class="giris belir"><p class="ust-yazi"><span>${esc(t.insUst)}</span></p><h2 id="ins-h">${esc(t.insH)}</h2><p>${esc(t.insP)}</p><p class="ek">${esc(t.yarat)}</p></div>
-      <figure class="sahne-kart belir"><img src="${t.yol}assets/img/sohbet.webp" width="${OLCU.sohbet[0]}" height="${OLCU.sohbet[1]}" loading="lazy" decoding="async" alt="${esc(t.sohbetEtiket)}"><figcaption>${esc(t.sohbetEtiket)}</figcaption></figure>
+      <div class="sahne-cift"><figure class="sahne-kart belir"><img src="${t.yol}assets/img/gitar.webp" width="${OLCU.gitar[0]}" height="${OLCU.gitar[1]}" loading="lazy" decoding="async" alt="${esc(t.gitarEtiket)}"><figcaption>${esc(t.gitarEtiket)}</figcaption></figure><figure class="sahne-kart belir"><img src="${t.yol}assets/img/sohbet.webp" width="${OLCU.sohbet[0]}" height="${OLCU.sohbet[1]}" loading="lazy" decoding="async" alt="${esc(t.sohbetEtiket)}"><figcaption>${esc(t.sohbetEtiket)}</figcaption></figure></div>
     </div>
     <ul class="portreler">${t.kisiler.map((k, i) => `<li class="portre belir"><img src="${t.yol}assets/img/yuz-${k}.webp" width="${OLCU['yuz-' + k][0]}" height="${OLCU['yuz-' + k][1]}" loading="lazy" decoding="async" alt="${AD[k]}"><span class="isim">${AD[k]}</span></li>`).join('')}</ul>
   </div>
@@ -246,12 +242,21 @@ function sayfa(t) {
   </div>
 </section>
 
-<section class="bolum" id="kasaba" aria-labelledby="kas-h">
+<section class="bolum" id="ev" aria-labelledby="ev-h">
   <div class="kap">
-    <div class="giris belir"><p class="ust-yazi"><span>${esc(t.kasUst)}</span></p><h2 id="kas-h">${esc(t.kasH)}</h2><p>${esc(t.kasP)}</p></div>
-    <div class="sayilar belir">${t.sayi.map(([b, s]) => `<div class="sayi"><b>${b}</b><span>${esc(s)}</span></div>`).join('')}</div>
-    <div class="yer-ust belir"><p class="ust-yazi"><span>${esc(t.yerUst)}</span></p><h3 class="yer-baslik">${esc(t.yerH)}</h3></div>
-    <ul class="yer-liste">${t.yerler.map(([b, s]) => `<li class="belir"><h3>${esc(b)}</h3><p>${esc(s)}</p></li>`).join('')}</ul>
+    <div class="giris belir"><p class="ust-yazi"><span>${esc(t.evUst)}</span></p><h2 id="ev-h">${esc(t.evH)}</h2></div>
+    <figure class="genis-kart belir"><img src="${t.yol}assets/img/oda.webp" width="${OLCU.oda[0]}" height="${OLCU.oda[1]}" loading="lazy" decoding="async" alt="${esc(t.odaResimEtiket)}"><figcaption>${esc(t.odaResimEtiket)}</figcaption></figure>
+    <ol class="ozellikler">${t.oz.map(([b, s], i) => `<li class="ozellik belir"><span class="no">0${i + 1}</span><h3>${esc(b)}</h3><p>${esc(s)}</p></li>`).join('')}</ol>
+  </div>
+</section>
+
+<section class="bolum boya" id="boya" aria-labelledby="boya-h">
+  <div class="kap">
+    <div class="giris belir"><p class="ust-yazi"><span>${esc(t.boyaUst)}</span></p><h2 id="boya-h">${esc(t.boyaH)}</h2><p>${esc(t.boyaP)}</p></div>
+    <div class="boya-izgara">
+      <div class="oda-kap">${odaSvg(esc(t.odaEtiket))}</div>
+      <div class="kanallar">${boyaKontrol(t)}</div>
+    </div>
   </div>
 </section>
 
