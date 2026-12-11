@@ -1,0 +1,14 @@
+# Ahali
+
+> Ahali is a life simulation in development for Windows PC by Yusuf Gunay (Gunay Studio). Raise a family across generations, build and paint the home you imagine, and watch a hand-painted town live on its own. Images on the site are target-look renders, not gameplay footage.
+
+## Pages
+- [Ahali (English)](https://yusufgunay-esq.github.io/ahali-site/): dream home building, one paint system for every surface, people with inner lives, a living town, four distinct places, FAQ
+- [Ahali (Turkce)](https://yusufgunay-esq.github.io/ahali-site/tr/): Turkish version
+
+## Facts
+- Status: in development, not yet playable
+- Platform: Windows PC first
+- Languages: Turkish and English
+- Content: family friendly, no alcohol or drugs
+- Studio: [Gunay Studio](https://yusufgunay-esq.github.io/)
