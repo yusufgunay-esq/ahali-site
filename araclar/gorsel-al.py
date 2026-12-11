@@ -7,7 +7,7 @@ KAYNAK = sys.argv[1] if len(sys.argv) > 1 else r"D:/Projelerim/Ahali/work/site_p
 HEDEF = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "img")
 ISLER = {"aile": ("aile", 1600, True), "sohbet": ("sohbet", 1100, True), "kusak": ("kusak", 1000, True),
          "yuz_defne": ("yuz-defne", 600, False), "yuz_tarik": ("yuz-tarik", 600, False),
-         "yuz_ece": ("yuz-ece", 600, False), "yuz_kemal": ("yuz-kemal", 600, False), "gitar": ("gitar", 900, True), "oda": ("oda", 1500, True)}
+         "yuz_ece": ("yuz-ece", 600, False), "yuz_kemal": ("yuz-kemal", 600, False), "gitar": ("gitar", 900, True)}
 olcu = {}
 for ad, (cik, gen, kirp) in ISLER.items():
     yol = os.path.join(KAYNAK, ad + ".png")

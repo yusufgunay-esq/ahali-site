@@ -245,7 +245,6 @@ function sayfa(t) {
 <section class="bolum" id="ev" aria-labelledby="ev-h">
   <div class="kap">
     <div class="giris belir"><p class="ust-yazi"><span>${esc(t.evUst)}</span></p><h2 id="ev-h">${esc(t.evH)}</h2></div>
-    <figure class="genis-kart belir"><img src="${t.yol}assets/img/oda.webp" width="${OLCU.oda[0]}" height="${OLCU.oda[1]}" loading="lazy" decoding="async" alt="${esc(t.odaResimEtiket)}"><figcaption>${esc(t.odaResimEtiket)}</figcaption></figure>
     <ol class="ozellikler">${t.oz.map(([b, s], i) => `<li class="ozellik belir"><span class="no">0${i + 1}</span><h3>${esc(b)}</h3><p>${esc(s)}</p></li>`).join('')}</ol>
   </div>
 </section>
