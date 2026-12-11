@@ -4,9 +4,9 @@
 
 Site: https://yusufgunay-esq.github.io/ahali-site/ · Türkçe: https://yusufgunay-esq.github.io/ahali-site/tr/
 
-![Ahali target look at golden hour](assets/img/og.jpg)
+![Ada, Emre, Zeynep and Kenji in front of the hillside house](assets/img/og.jpg)
 
-The images are target-look renders from our own art pipeline, the bar the game is built to, not gameplay footage.
+The people are rendered headless in Blender from Ahali's own character models and posed with the game's own animation clips (`araclar/blender/site_poz.py` in the game repo). The hillside and the paintable room are SVG drawn in code (`araclar/sahne.mjs`). None of it is gameplay footage.
 
 ## Build
 Static site, no framework. Both languages come from one template:
@@ -15,4 +15,4 @@ Static site, no framework. Both languages come from one template:
 node araclar/build.mjs
 ```
 
-Fonts: Fraunces and Figtree (SIL OFL 1.1), self-hosted. A game by [Günay Studio](https://yusufgunay-esq.github.io/). All rights reserved.
+Fonts: Zen Maru Gothic and Figtree (SIL OFL 1.1), self-hosted. A game by [Günay Studio](https://yusufgunay-esq.github.io/). All rights reserved.
