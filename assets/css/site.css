@@ -64,11 +64,13 @@ button{font:inherit;color:inherit}
 .dugme:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--murekkep)}
 .dugme.ikincil{background:#FFFDF7;color:var(--murekkep)}
 .saat{position:absolute;left:clamp(14px,4vw,44px);bottom:clamp(16px,4svh,40px);background:#FFFDF7;border:var(--kontur);border-radius:20px;padding:12px 14px;box-shadow:var(--cel);color:var(--murekkep)}
-.saat-ust{display:flex;align-items:baseline;gap:10px;margin:0 4px 8px;font-size:.85rem;color:var(--murekkep-2)}
+.saat-ust{display:flex;align-items:center;gap:10px;margin:0 4px 10px;font-size:.8rem}
+.saat-ust span{font-weight:700;padding:4px 10px;border:2px solid var(--murekkep);border-radius:999px;background:var(--tereyag);color:var(--murekkep)}
 .saat-ust b{font:900 1.8rem/1 var(--baslik);color:var(--murekkep);font-variant-numeric:tabular-nums}
 .saat-dugmeler{display:flex;gap:6px;flex-wrap:wrap}
-.saat-dugmeler button{border:2px solid var(--murekkep);background:#FFFDF7;border-radius:999px;padding:7px 12px;font-size:.85rem;font-weight:600;cursor:pointer}
-.saat-dugmeler button[aria-pressed="true"]{background:var(--murekkep);color:#FFF6EA}
+.saat-dugmeler button{border:2px solid var(--murekkep);background:#FFFDF7;border-radius:999px;padding:7px 12px;font-size:.85rem;font-weight:600;cursor:pointer;box-shadow:2px 2px 0 var(--murekkep);transition:transform .12s,box-shadow .12s}
+.saat-dugmeler button:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--murekkep)}
+.saat-dugmeler button[aria-pressed="true"]{background:var(--kiremit);color:#FFF6EA}
 .kaydir{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font-size:.8rem;font-weight:600;background:#FFFDF7;border:2px solid var(--murekkep);border-radius:999px;padding:5px 12px}
 @media (max-width:900px){.kahraman-kisiler{height:auto;width:min(72vw,520px);right:4vw;bottom:124px}.kaydir{display:none}}
 @media (max-width:760px){.saat{left:12px;right:12px;bottom:12px;top:auto;padding:10px}.saat-ust{margin-bottom:6px}.saat-dugmeler{flex-wrap:nowrap}.saat-dugmeler button{flex:1;padding:7px 4px;font-size:.8rem}.kahraman-ic{top:76px;left:12px;right:12px;max-width:none;padding:16px 18px}.kahraman h1{font-size:min(10.4vw,2.6rem);margin:.35em 0 .25em}.kahraman .alt{font-size:.98rem}.dugmeler{margin-top:14px;gap:8px}.dugme{padding:10px 16px}}
@@ -191,3 +193,7 @@ button{font:inherit;color:inherit}
 .genis-kart{margin:0 0 clamp(28px,4vw,48px);border:var(--kontur);border-radius:28px;box-shadow:var(--cel);position:relative;background:#FFFDF7}
 .genis-kart img{display:block;width:100%;height:auto;border-radius:25px}
 .genis-kart figcaption{position:absolute;left:18px;bottom:-18px;background:#FFFDF7;color:var(--murekkep);border:var(--kontur);border-radius:18px;padding:8px 14px;font-weight:600;font-size:.95rem;box-shadow:3px 3px 0 var(--murekkep)}
+
+/* Anime HUD language shared with the game: halftone corner on cel cards */
+.saat,.kahraman-ic{isolation:isolate}
+.saat::before,.kahraman-ic::before{content:"";position:absolute;right:0;top:0;width:120px;height:76px;border-radius:0 18px 0 0;background:radial-gradient(circle,rgba(58,38,48,.14) 1.2px,transparent 1.5px) 0 0/8px 8px;-webkit-mask:linear-gradient(225deg,#000,transparent 70%);mask:linear-gradient(225deg,#000,transparent 70%);pointer-events:none;z-index:-1}
