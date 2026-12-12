@@ -134,6 +134,19 @@ button{font:inherit;color:inherit}
 .portre img{width:100%;height:auto;aspect-ratio:9/11;object-fit:cover}
 .isim{position:absolute;left:12px;bottom:12px;background:#FFFDF7;color:var(--murekkep);border:2px solid var(--murekkep);border-radius:999px;padding:4px 12px;font:900 1rem/1.2 var(--baslik)}
 
+/* frames from the town: real captures pinned like the game's own photo board */
+.kareler{background:var(--kirec-2)}
+.pano{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,34px);align-items:start}
+.kare-kart{position:relative;margin:0;background:#FFFDF7;border:var(--kontur);border-radius:20px;padding:10px 10px 12px;box-shadow:var(--cel)}
+.kare-kart img{width:100%;height:auto;border-radius:11px}
+.kare-kart figcaption{padding:10px 6px 0;font:600 .86rem/1.4 var(--sans);color:var(--murekkep-2);letter-spacing:.01em}
+.kare-kart::before{content:"";position:absolute;top:-11px;left:50%;width:88px;height:24px;transform:translateX(-50%) rotate(-2.5deg);background:color-mix(in oklab,var(--tereyag) 82%,#fff);opacity:.92;border:1.5px solid rgba(58,38,48,.35);border-radius:3px}
+.kare-kart:nth-child(2)::before{background:color-mix(in oklab,var(--pudra) 78%,#fff);transform:translateX(-50%) rotate(2deg);}
+.kare-kart:nth-child(3)::before{background:color-mix(in oklab,var(--gul) 78%,#fff);transform:translateX(-50%) rotate(-1.5deg);}
+.kare-kart.buyuk{grid-column:1 / -1}
+.kare-kart.buyuk::before{width:130px}
+@media (max-width:640px){.pano{grid-template-columns:1fr}}
+
 /* bonds */
 .bag{background:var(--kirec-2)}
 .bag-izgara{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:center}
@@ -179,6 +192,7 @@ button{font:inherit;color:inherit}
 .son{background:var(--murekkep);color:#EFE4D0;padding:48px clamp(16px,4vw,44px)}
 .son .kap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
 .son a{color:#FFF8EE}
+.son .yazi-marka{color:var(--murekkep);box-shadow:4px 4px 0 rgba(255,248,238,.9)}
 
 /* reveal: opacity and transform only */
 .belir{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}

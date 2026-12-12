@@ -25,7 +25,7 @@ const L = {
     desc: 'Ahali is a life simulation in development for PC: move into a small town where everyone has a past, raise a family across generations and leave your mark on the town.',
     heroEtiket: 'A limewashed house with a terracotta roof on a hillside above a bay, drawn for this site.',
     aileEtiket: 'Kemal, Defne, Ece and Tarık, an Ahali family, rendered from the game’s own character models.',
-    nav: ['Town', 'People', 'Home', 'Paint', 'FAQ'], menu: 'Main',
+    nav: ['Town', 'People', 'Frames', 'Home', 'Paint', 'FAQ'], menu: 'Main',
     atla: 'Skip to content',
     ust: 'Life simulation · in development · PC',
     h1: 'A town with thirty years of history. Your family is the next chapter.',
@@ -56,8 +56,11 @@ const L = {
     sayi: [['40–60', 'residents in a village'], ['80–110', 'in a coastal town'], ['180–220', 'in the metropolis']],
     yerUst: 'Places & journeys', yerH: 'Four kinds of place, linked by roads, ferries and trains.',
     yerler: [['Metropolis', 'Penthouses, cafés and a night club of music, dance, coffee and fresh juice.'], ['Coast', 'A marina, a lighthouse pier and boats that take you out to sea.'], ['Mountain', 'A climbing trail to the lookout. The trip is its own scene, and the photos come home with you.'], ['Village', 'Pastures, farms, a tea house on the square and quiet water.']],
+    kareUst: 'In the game', kareH: 'Frames from the town.',
+    kareP: 'Real captures from the work-in-progress PC build, taken in the game’s own renderer: a front garden at golden hour, the house opened like a dollhouse, and dinner on the kitchen table. Nothing here is concept art.',
+    kareler: [['kare-bahce', 'Out the front door, golden hour'], ['kare-sofra', 'Dinner by the open doors'], ['kare-kesit', 'The house opens like a dollhouse']],
     notH: 'About these pictures',
-    notP: 'The people are rendered from Ahali’s own character models and posed with our own stance code, tuned to measured reference poses. The hillside and the paintable room are drawn for this site. None of it is gameplay footage; that comes when the first playable day is ready.',
+    notP: 'The people on the cards are rendered from Ahali’s own character models and posed with our own stance code, tuned to measured reference poses. The hillside and the paintable room are drawn for this site. The frames in “Frames from the town” are real captures from the in-development build; everything else is illustration, not gameplay footage.',
     sssH: 'Questions',
     sss: [
       ['Can I play Ahali now?', 'Not yet. Ahali is in development for PC.'],
@@ -73,7 +76,7 @@ const L = {
     desc: 'Ahali, PC için geliştirilen bir yaşam simülasyonu: herkesin bir geçmişi olan küçük bir kasabaya taşın, kuşaklar boyu bir aile büyüt, kasabada iz bırak.',
     heroEtiket: 'Koyun üstündeki yamaçta kiremit çatılı badanalı bir ev; bu site için çizildi.',
     aileEtiket: 'Bir Ahali ailesi: Kemal, Defne, Ece ve Tarık; oyunun kendi karakter modellerinden render edildi.',
-    nav: ['Kasaba', 'İnsanlar', 'Ev', 'Boya', 'SSS'], menu: 'Ana menü',
+    nav: ['Kasaba', 'İnsanlar', 'Kareler', 'Ev', 'Boya', 'SSS'], menu: 'Ana menü',
     atla: 'İçeriğe geç',
     ust: 'Yaşam simülasyonu · geliştiriliyor · PC',
     h1: 'Otuz yıllık bir kasaba. Sıradaki bölüm senin ailen.',
@@ -104,8 +107,11 @@ const L = {
     sayi: [['40–60', 'sakin, köyde'], ['80–110', 'sahil kasabasında'], ['180–220', 'metropolde']],
     yerUst: 'Yerler ve yolculuklar', yerH: 'Dört çeşit yer; yollar, vapurlar ve trenlerle bağlı.',
     yerler: [['Metropol', 'Çatı katları, kafeler ve müzik, dans, kahve, taze meyve suyunun gece kulübü.'], ['Sahil', 'Marina, fener iskelesi ve seni açık denize götüren tekneler.'], ['Dağ', 'Seyir tepesine tırmanış patikası. Yolculuk kendi sahnesinde geçer, fotoğraflar seninle eve gelir.'], ['Köy', 'Meralar, çiftlikler, meydanda bir çay ocağı ve sakin sular.']],
+    kareUst: 'Oyunun içinden', kareH: 'Kasabadan kareler.',
+    kareP: 'Geliştirilmekte olan PC sürümünden gerçek kareler: oyunun kendi renderer’ında çekildi. Altın saatte ön bahçe, oyuncak ev gibi açılan ev ve mutfakta akşam yemeği. Burada konsept çizim yok.',
+    kareler: [['kare-bahce', 'Kapının önü, altın saat'], ['kare-sofra', 'Açık kapıların yanında akşam yemeği'], ['kare-kesit', 'Ev, oyuncak ev gibi açılır']],
     notH: 'Bu görseller hakkında',
-    notP: 'İnsanlar Ahali’nin kendi karakter modellerinden render edildi; duruşlar kendi duruş kodumuzdan, ölçülmüş referans pozlara göre ayarlandı. Yamaç ve boyanabilir oda bu site için çizildi. Hiçbiri oyun görüntüsü değil; o, ilk oynanabilir gün hazır olunca gelecek.',
+    notP: 'Kartlardaki insanlar Ahali’nin kendi karakter modellerinden render edildi; duruşlar kendi duruş kodumuzdan, ölçülmüş referans pozlara göre ayarlandı. Yamaç ve boyanabilir oda bu site için çizildi. “Kasabadan kareler” geliştirilmekte olan sürümden alınmış gerçek oyun kareleri; geri kalanı oyun görüntüsü değil, illüstrasyon.',
     sssH: 'Sorular',
     sss: [
       ['Ahali’yi şimdi oynayabilir miyim?', 'Henüz değil. Ahali PC için geliştiriliyor.'],
@@ -184,9 +190,10 @@ function sayfa(t) {
   <nav class="menu" aria-label="${esc(t.menu)}">
     <a class="gizle" href="#kasaba">${t.nav[0]}</a>
     <a class="gizle" href="#insanlar">${t.nav[1]}</a>
-    <a class="gizle" href="#ev">${t.nav[2]}</a>
-    <a class="gizle" href="#boya">${t.nav[3]}</a>
-    <a class="gizle" href="#sss">${t.nav[4]}</a>
+    <a class="gizle" href="#kareler">${t.nav[2]}</a>
+    <a class="gizle" href="#ev">${t.nav[3]}</a>
+    <a class="gizle" href="#boya">${t.nav[4]}</a>
+    <a class="gizle" href="#sss">${t.nav[5]}</a>
     <a class="dil" href="${t.digerYol}" hreflang="${t.lang === 'tr' ? 'en' : 'tr'}" lang="${t.lang === 'tr' ? 'en' : 'tr'}" aria-label="${t.digerEtiket}">${t.digerAd}</a>
   </nav>
 </header>
@@ -229,6 +236,13 @@ function sayfa(t) {
       <div class="sahne-cift"><figure class="sahne-kart belir"><img src="${t.yol}assets/img/gitar.webp" width="${OLCU.gitar[0]}" height="${OLCU.gitar[1]}" loading="lazy" decoding="async" alt="${esc(t.gitarEtiket)}"><figcaption>${esc(t.gitarEtiket)}</figcaption></figure><figure class="sahne-kart belir"><img src="${t.yol}assets/img/sohbet.webp" width="${OLCU.sohbet[0]}" height="${OLCU.sohbet[1]}" loading="lazy" decoding="async" alt="${esc(t.sohbetEtiket)}"><figcaption>${esc(t.sohbetEtiket)}</figcaption></figure></div>
     </div>
     <ul class="portreler">${t.kisiler.map((k, i) => `<li class="portre belir"><img src="${t.yol}assets/img/yuz-${k}.webp" width="${OLCU['yuz-' + k][0]}" height="${OLCU['yuz-' + k][1]}" loading="lazy" decoding="async" alt="${AD[k]}"><span class="isim">${AD[k]}</span></li>`).join('')}</ul>
+  </div>
+</section>
+
+<section class="bolum kareler" id="kareler" aria-labelledby="kare-h">
+  <div class="kap">
+    <div class="giris belir"><p class="ust-yazi"><span>${esc(t.kareUst)}</span></p><h2 id="kare-h">${esc(t.kareH)}</h2><p>${esc(t.kareP)}</p></div>
+    <div class="pano">${t.kareler.map(([k, s], i) => `<figure class="kare-kart${i === 0 ? ' buyuk' : ''} belir"><img src="${t.yol}assets/img/${k}.webp" width="${OLCU[k][0]}" height="${OLCU[k][1]}" loading="lazy" decoding="async" alt="${esc(s)}"><figcaption>${esc(s)}</figcaption></figure>`).join('')}</div>
   </div>
 </section>
 
